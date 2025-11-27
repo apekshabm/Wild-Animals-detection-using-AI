@@ -15,8 +15,5 @@ This project explores AI as a solution for early detection and alert systems.
 
 ## Methodology
 Dataset Collection → Annotation (Roboflow) → YOLOv8 Model Training → Testing → Evaluation
- Dataset images collected from public datasets (Google, Kaggle, wildlife repositories)
-- Images labeled with bounding boxes using Roboflow
-- Training performed using YOLOv8 Algorithm
  
 
